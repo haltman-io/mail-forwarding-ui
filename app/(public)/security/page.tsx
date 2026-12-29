@@ -140,7 +140,7 @@ export default function SecurityPage() {
           {/* Reporting */}
           <section className="space-y-4">
             <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[var(--text-primary)]">
-              Bug Bounty & Reporting
+              Vulnerability Reporting
             </h2>
             <div className="space-y-4 font-mono text-sm leading-[1.6] text-[var(--text-secondary)]">
               <p>Vulnerabilities must be reported via email. Please send your report to both <a href="mailto:security@haltman.io" className="text-[var(--neu-green)] underline underline-offset-4 hover:text-[var(--text-primary)] transition-colors">security@haltman.io</a> and <a href="mailto:members@proton.thc.org" className="text-[var(--neu-green)] underline underline-offset-4 hover:text-[var(--text-primary)] transition-colors">members@proton.thc.org</a>. Sending to either one is fine (we sync up internally), but copying both ensures the fastest response time.</p>
@@ -172,11 +172,11 @@ Component/URL: (E.g. /api/v1/auth or mail-forwarding-api)
               </div>
 
               <p className="mt-4">
-                Confirmed vulnerabilities will be generously rewarded, and your alias will be immortalized in our{" "}
+                Confirmed vulnerabilities are rewarded with a permanent entry in our{" "}
                 <Link href="/hall-of-fame" className="text-[var(--neu-green)] underline underline-offset-4 transition-colors hover:text-[var(--text-primary)]">
                   Hall of Fame
                 </Link>
-                ! We strongly value hackers who communicate responsibly.
+                , for as long as the project exists. We can&apos;t pay researchers yet: this project has no income and no financial interests behind it. We strongly value hackers who communicate responsibly.
               </p>
             </div>
           </section>
