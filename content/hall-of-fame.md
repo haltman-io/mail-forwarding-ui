@@ -4,6 +4,15 @@ Researchers who reported legitimate vulnerabilities and helped make the service 
 
 ## 2026
 
+### Dec 25, 2026
+---
+
+* **[RESEARCHER]**: nonbangkok  
+* **[STATUS]**: Patched  
+* **[SEVERITY]**: Critical  
+* **[IMPACT]**: Authenticated forgery of any address on any hosted domain, with a valid DKIM signature that passed DMARC even under `p=reject`.  
+* **[DESCRIPTION]**: Loopback reinjection on `127.0.0.1:10025` inherited `smtpd_milters` from `main.cf`. OpenDKIM treated the filter's `127.0.0.1` connection as trusted and signed the `From:` header of mail `pgp-encryptor-filter` had forwarded unchanged. Outside mail could leave with a valid DKIM signature for any address on any hosted domain, including third-party custom domains.  
+
 ### Oct 24, 2026
 ---
 
